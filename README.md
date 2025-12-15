@@ -7,6 +7,9 @@
 
 A modern, responsive contact management application built with vanilla JavaScript, Bootstrap, and localStorage for data persistence. Designed for efficient contact organization with features like favorites, emergency contacts, and real-time search.
 
+> 🔗 **[Click Here to View Live Demo](https://rawwann.github.io/contacthub/)**
+
+
 ## 🚀 Features
 
 - **Add, Edit, and Delete Contacts**: Full CRUD operations with intuitive modal forms.
@@ -63,15 +66,6 @@ A modern, responsive contact management application built with vanilla JavaScrip
 5. **Managing Favorites/Emergency**:
    - Toggle favorite or emergency status using the star/heart icons.
    - View quick lists in the sidebar.
-
-## 📸 Screenshots
-
-*(Add screenshots here if available)*
-
-- Main Dashboard
-- Add Contact Modal
-- Contact Cards View
-- Sidebar with Favorites and Emergency Lists
 
 
 ## 📄 License
